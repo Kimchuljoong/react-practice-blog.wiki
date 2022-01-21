@@ -11,7 +11,7 @@
 ```JavaScript
 let [titles, setTitles] = useState(["서울시 맛집 정보", "경기도 맛집 정보", "대구 맛집 정보"]);  
 let firstTitle = titles[0];  
-let newTitles = [...titles];  
+let newTitles = [...titles];  // ... spread operator를 이용 deepcopy state데이터는 immutable 해야하기 때문
 newTitles[0] = "부산 맛집 정보";  
 setTitles(newTitles);
 ```
